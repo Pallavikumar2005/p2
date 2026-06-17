@@ -315,6 +315,13 @@ Hello World!
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
+mvn archetype:generate
+cd hello-maven
+mvn compile
+mvn test
+mvn package
+java -cp target/classes com.example.App
+
 🧪 WHAT YOU MUST DEMONSTRATE IN EXAM
 
 1. Create Maven project using archetype command
