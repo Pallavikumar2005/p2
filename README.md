@@ -315,12 +315,21 @@ Hello World!
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-mvn archetype:generate
-cd hello-maven
+```bash
 mvn compile
 mvn test
 mvn package
 java -cp target/classes com.example.App
+```
+
+If your JAR name is required for execution, use:
+
+```bash
+java -cp target/hello-maven-1.0-SNAPSHOT.jar com.example.App
+```
+
+For most Maven lab exams, after `mvn package`, the first command block is sufficient.
+
 
 🧪 WHAT YOU MUST DEMONSTRATE IN EXAM
 
